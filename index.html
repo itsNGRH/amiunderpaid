@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Am I Underpaid?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <h1>Am I Underpaid?</h1>
+    <p>Find your real hourly worth in 30 seconds.</p>
+
+    <form id="calculator">
+        <label>
+            Monthly Income ($)
+            <input type="number" id="income" required />
+        </label>
+
+        <br /><br />
+
+        <label>
+            Hours Worked Per Week
+            <input type="number" id="hours" required />
+        </label>
+
+        <br /><br />
+
+        <label>
+            Monthly Expenses ($)
+            <input type="number" id="expenses" required />
+        </label>
+
+        <br /><br />
+
+        <label>
+            Tax Percentage (%)
+            <input type="number" id="tax" required />
+        </label>
+
+        <br /><br />
+
+        <button type="submit">Calculate</button>
+    </form>
+
+    <div id="result" style="display: none;"></div>
+
+    <p style="font-size: 0.9rem; color: #666;">
+    Your data stays in your browser. Nothing is saved or sent anywhere.
+    </p>
+
+  <script src="script.js"></script>
+</body>
+</html>
